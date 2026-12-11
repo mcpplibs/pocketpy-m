@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/pocketpy) 中作为 `pocketpy` feature 统一维护（`import mcpplibs.mwrap.pocketpy;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # pocketpy
 
 > 通过 C++23 模块使用 PocketPy（小巧的可嵌入 Python 3 解释器）。
