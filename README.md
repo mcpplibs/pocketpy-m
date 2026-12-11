@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/pocketpy) as the `pocketpy` feature (`import mcpplibs.mwrap.pocketpy;`). This repository and its published packages stay as they are and get no new releases.
+
 # pocketpy
 
 > PocketPy, the small embeddable Python 3 interpreter, through C++23 modules.
