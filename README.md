@@ -1,4 +1,5 @@
-> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/pocketpy) as the `pocketpy` feature (`import mcpplibs.mwrap.pocketpy;`). This repository and its published packages stay as they are and get no new releases.
+> [!WARNING]
+> This repository has moved to [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap), where [`pocketpy`](https://github.com/mcpplibs/mwrap/tree/main/modules/pocketpy) is maintained; it gets no new releases.
 
 # pocketpy
 
